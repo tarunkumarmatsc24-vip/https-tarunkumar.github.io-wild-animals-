@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WILD ANIMALS</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f1f7ed;color:#24351f;margin:0;padding:30px}
+    main{max-width:760px;margin:auto;background:white;padding:28px;border-radius:12px}
+    h1{color:#315d2b} li{margin:12px 0} a{color:#176b37}
+    footer{margin-top:35px;padding-top:15px;border-top:1px solid #ddd}
+  </style>
+</head>
+<body>
+<main>
+  <h1>WILD ANIMALS</h1>
+  <h3>List of wild animals in Africa</h3>
+  <ul>
+    <li><a href="lion.html">Lion</a></li>
+    <li><a href="elephant.html">African Elephant</a></li>
+    <li>Giraffe</li>
+    <li>Zebra</li>
+    <li>Cheetah</li>
+    <li>Rhinoceros</li>
+  </ul>
+  <footer>
+    <a href="mailto:tarunkumarmatsc24@pgdav.du.ac.in?subject=Wild%20Animals%20Website&body=Hello%2C%20I%20visited%20your%20WILD%20ANIMALS%20website.">Designed by: Tarun Kumar. Click to contact.</a>
+  </footer>
+</main>
+</body>
+</html>
